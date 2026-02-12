@@ -1,0 +1,71 @@
+body{
+    margin:0;
+    font-family:Segoe UI;
+    background:#000000;
+    color:#ffffff;
+}
+
+header{
+    background:#001f3f;
+    padding:15px;
+    text-align:center;
+    color:#FFD700;
+}
+
+nav{
+    background:#111;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:#ffffff;
+    margin:10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#FFA500;
+}
+
+.container{
+    padding:20px;
+}
+
+.card{
+    background:#001f3f;
+    padding:15px;
+    margin-bottom:15px;
+    border-left:5px solid #FFD700;
+}
+
+button{
+    background:#FFA500;
+    color:#000;
+    border:none;
+    padding:10px 15px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+input,select,textarea{
+    width:100%;
+    padding:8px;
+    margin:5px 0;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#FFD700;
+    color:#000;
+}
+
+td,th{
+    border:1px solid #fff;
+    padding:8px;
+}
